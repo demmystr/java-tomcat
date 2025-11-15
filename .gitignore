@@ -1,0 +1,64 @@
+# ================================
+# Maven build directories
+# ================================
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ================================
+# IntelliJ IDEA
+# ================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+
+# ================================
+# Tomcat deployment folders
+# (generated inside /target)
+# ================================
+tomcat-crud-1.0-SNAPSHOT/
+tomcat-crud-*.war
+
+# ================================
+# Maven Surefire test reports
+# ================================
+surefire-reports/
+
+# ================================
+# Generated sources
+# ================================
+generated-sources/
+generated-test-sources/
+
+# ================================
+# Maven status files
+# ================================
+maven-status/
+maven-archiver/
+
+# ================================
+# Compiled class files
+# ================================
+*.class
+
+# ================================
+# Temporary files
+# ================================
+*.tmp
+*.bak
+*.swp
+*.swo
